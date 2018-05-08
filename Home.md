@@ -1,1 +1,1 @@
-print("butt")
+prin")
